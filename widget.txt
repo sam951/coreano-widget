@@ -1,0 +1,40 @@
+안녕하세요;annyeonghaseyo;Ciao / Buongiorno (formale);안녕하세요, 만나서 반가워요.;Ciao, piacere di conoscerti.
+감사합니다;gamsahamnida;Grazie;도와줘서 감사합니다.;Grazie per avermi aiutato.
+죄송합니다;joesonghamnida;Mi scusi;늦어서 죄송합니다.;Mi scusi per il ritardo.
+네;ne;Sì;네, 맞아요.;Sì, è giusto.
+아니요;aniyo;No;아니요, 괜찮아요.;No, va bene così.
+물;mul;Acqua;물 좀 주세요.;Mi dia un po' d'acqua, per favore.
+밥;bap;Riso / pasto;밥 먹었어요?;Hai mangiato?
+사람;saram;Persona;저 사람은 누구예요?;Chi è quella persona?
+친구;chingu;Amico;친구를 만나요.;Incontro un amico.
+학교;hakgyo;Scuola;학교에 가요.;Vado a scuola.
+집;jip;Casa;집에 가고 싶어요.;Voglio andare a casa.
+가다;gada;Andare;지금 어디 가요?;Dove vai adesso?
+오다;oda;Venire;친구가 와요.;Arriva un amico.
+먹다;meokda;Mangiare;김치를 먹어요.;Mangio il kimchi.
+마시다;masida;Bere;커피를 마셔요.;Bevo un caffè.
+보다;boda;Guardare / vedere;영화를 봐요.;Guardo un film.
+하다;hada;Fare;한국어 공부를 해요.;Studio coreano.
+좋다;jota;Essere buono / bello;날씨가 좋아요.;Il tempo è bello.
+크다;keuda;Essere grande;이 집은 커요.;Questa casa è grande.
+작다;jakda;Essere piccolo;가방이 작아요.;La borsa è piccola.
+맛있다;masitda;Essere buono (cibo);이 음식은 맛있어요.;Questo cibo è buono.
+오늘;oneul;Oggi;오늘은 월요일이에요.;Oggi è lunedì.
+내일;naeil;Domani;내일 만나요.;Ci vediamo domani.
+어제;eoje;Ieri;어제 바빴어요.;Ieri ero impegnato.
+시간;sigan;Tempo / ora;시간이 없어요.;Non ho tempo.
+책;chaek;Libro;책을 읽어요.;Leggo un libro.
+한국어;hangugeo;Lingua coreana;한국어를 공부해요.;Studio il coreano.
+이탈리아;itallia;Italia;저는 이탈리아 사람이에요.;Sono italiano.
+커피;keopi;Caffè;커피 한 잔 주세요.;Un caffè, per favore.
+가족;gajok;Famiglia;가족이 보고 싶어요.;Mi manca la famiglia.
+이름;ireum;Nome;이름이 뭐예요?;Come ti chiami?
+어디;eodi;Dove;화장실이 어디예요?;Dov'è il bagno?
+얼마;eolma;Quanto (prezzo);이거 얼마예요?;Quanto costa questo?
+알다;alda;Sapere / conoscere;그 사람을 알아요.;Conosco quella persona.
+모르다;moreuda;Non sapere;잘 모르겠어요.;Non lo so bene.
+비;bi;Pioggia;비가 와요.;Piove.
+바다;bada;Mare;바다에 가고 싶어요.;Voglio andare al mare.
+음식;eumsik;Cibo;한국 음식을 좋아해요.;Mi piace il cibo coreano.
+일;il;Lavoro;오늘 일이 많아요.;Oggi ho molto lavoro.
+노래;norae;Canzone;노래를 불러요.;Canto una canzone.
