@@ -1,0 +1,60 @@
+하나;hana;Uno (numero nativo);사과 하나 주세요.;Una mela, per favore.
+둘;dul;Due (numero nativo);우리는 둘이에요.;Siamo in due.
+셋;set;Tre (numero nativo);아이가 셋이에요.;Ho tre figli.
+넷;net;Quattro (numero nativo);우리 가족은 넷이에요.;In famiglia siamo in quattro.
+다섯;daseot;Cinque (numero nativo);사과 다섯 개 주세요.;Cinque mele, per favore.
+삼;sam;Tre (numero sino-coreano);삼 층에 있어요.;È al terzo piano.
+십;sip;Dieci (numero sino-coreano);십 분 걸려요.;Ci vogliono dieci minuti.
+백;baek;Cento (numero sino-coreano);백 원이에요.;Sono cento won.
+지금;jigeum;Adesso;지금 몇 시예요?;Che ore sono adesso?
+아침;achim;Mattina / colazione;아침을 먹어요.;Faccio colazione.
+점심;jeomsim;Pranzo / mezzogiorno;같이 점심 먹어요.;Pranziamo insieme.
+저녁;jeonyeok;Sera / cena;저녁에 친구를 만나요.;La sera vedo un amico.
+밤;bam;Notte;밤에 자요.;Di notte dormo.
+주말;jumal;Fine settimana;주말에 뭐 해요?;Cosa fai nel fine settimana?
+토요일;toyoil;Sabato;토요일에 시간 있어요?;Sei libero sabato?
+일요일;iryoil;Domenica;일요일에 쉬어요.;La domenica mi riposo.
+어머니;eomeoni;Madre;어머니가 집에 있어요.;Mia madre è a casa.
+아버지;abeoji;Padre;아버지는 회사원이에요.;Mio padre è impiegato.
+동생;dongsaeng;Fratello minore / sorella minore;동생은 학생이에요.;Mio fratello minore è uno studente.
+아이;ai;Bambino / figlio;아이가 자요.;Il bambino dorme.
+남자;namja;Uomo / ragazzo;저 남자는 제 친구예요.;Quel ragazzo è un mio amico.
+여자;yeoja;Donna / ragazza;여자 친구가 있어요?;Hai la ragazza?
+선생님;seonsaengnim;Insegnante;선생님, 질문 있어요.;Prof, ho una domanda.
+학생;haksaeng;Studente;저는 학생이에요.;Sono uno studente.
+빵;ppang;Pane;아침에 빵을 먹어요.;A colazione mangio pane.
+우유;uyu;Latte;우유를 마셔요.;Bevo del latte.
+차;cha;Tè / automobile;차를 마셔요.;Bevo un tè.
+과일;gwail;Frutta;과일을 많이 먹어요.;Mangio molta frutta.
+사과;sagwa;Mela / scuse;사과가 맛있어요.;La mela è buona.
+고기;gogi;Carne;고기를 안 먹어요.;Non mangio carne.
+라면;ramyeon;Ramen (noodle istantanei);라면을 먹어요.;Mangio il ramen.
+맥주;maekju;Birra;맥주를 좋아해요.;Mi piace la birra.
+은행;eunhaeng;Banca;은행이 어디에 있어요?;Dov'è la banca?
+병원;byeongwon;Ospedale / clinica;병원에 가요.;Vado dal medico.
+식당;sikdang;Ristorante;이 식당은 싸요.;Questo ristorante è economico.
+시장;sijang;Mercato;시장에서 과일을 사요.;Compro la frutta al mercato.
+역;yeok;Stazione;역 앞에서 만나요.;Ci vediamo davanti alla stazione.
+회사;hoesa;Azienda / ufficio;회사에 다녀요.;Lavoro in un'azienda.
+도서관;doseogwan;Biblioteca;도서관에서 책을 빌려요.;Prendo in prestito un libro in biblioteca.
+가게;gage;Negozio;가게에서 우유를 사요.;Compro il latte al negozio.
+사다;sada;Comprare;빵을 사요.;Compro il pane.
+자다;jada;Dormire;일찍 자요.;Vado a letto presto.
+읽다;ikda;Leggere;신문을 읽어요.;Leggo il giornale.
+쓰다;sseuda;Scrivere / usare;편지를 써요.;Scrivo una lettera.
+만나다;mannada;Incontrare;어디에서 만나요?;Dove ci vediamo?
+공부하다;gongbuhada;Studiare;매일 공부해요.;Studio tutti i giorni.
+듣다;deutda;Ascoltare;음악을 들어요.;Ascolto musica.
+기다리다;gidarida;Aspettare;친구를 기다려요.;Aspetto un amico.
+비싸다;bissada;Essere caro;이 가방은 비싸요.;Questa borsa è cara.
+싸다;ssada;Essere economico;과일이 싸요.;La frutta costa poco.
+바쁘다;bappeuda;Essere impegnato;요즘 바빠요.;In questo periodo sono impegnato.
+덥다;deopda;Fare caldo / avere caldo;오늘은 더워요.;Oggi fa caldo.
+춥다;chupda;Fare freddo / avere freddo;겨울은 추워요.;D'inverno fa freddo.
+재미있다;jaemiitda;Essere divertente / interessante;한국어는 재미있어요.;Il coreano è interessante.
+뭐;mwo;Cosa;이게 뭐예요?;Cos'è questo?
+누구;nugu;Chi;누구를 기다려요?;Chi stai aspettando?
+언제;eonje;Quando;생일이 언제예요?;Quand'è il tuo compleanno?
+왜;wae;Perché;왜 한국어를 공부해요?;Perché studi il coreano?
+어떻게;eotteoke;Come;이거 어떻게 해요?;Come si fa questo?
+안녕히 가세요;annyeonghi gaseyo;Arrivederci (a chi se ne va);안녕히 가세요, 내일 봐요.;Arrivederci, a domani.
