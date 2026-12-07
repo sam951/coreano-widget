@@ -24,6 +24,8 @@ Esempio:
 물;mul;Acqua;물 좀 주세요.;Mi dia un po' d'acqua, per favore.
 ```
 
+Lettura: romanizzazione riveduta (RR) basata sulla pronuncia, senza marcare la tensificazione (읽다 → ikda, 좋다 → jota, 먹다 → meokda).
+
 Regole (fatte rispettare da `scripts/valida.py` su `liste/*.txt` e `widget.txt`):
 
 - UTF-8 senza BOM, fine riga LF;
