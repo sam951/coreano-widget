@@ -1,0 +1,738 @@
+##KUSTOMCLIP##
+{
+ "clip_version": 1,
+ "clip_cut": [],
+ "clip_modules": [
+  {
+   "internal_type": "KomponentModule",
+   "internal_title": "Coreano",
+   "internal_description": "Parola coreana con lettura, significato ed esempio",
+   "internal_locked": "false",
+   "position_anchor": "TOPLEFT",
+   "globals_list": {
+    "url": {
+     "index": 1,
+     "type": "TEXT",
+     "title": "URL lista (raw GitHub)",
+     "value": "https://raw.githubusercontent.com/sam951/coreano-widget/main/widget.txt"
+    },
+    "locale": {
+     "index": 15,
+     "type": "TEXT",
+     "title": "Lista di riserva (offline)",
+     "value": "안녕하세요;annyeonghaseyo;Ciao / Buongiorno (formale);안녕하세요, 만나서 반가워요.;Ciao, piacere di conoscerti.\n감사합니다;gamsahamnida;Grazie;도와줘서 감사합니다.;Grazie per avermi aiutato.\n죄송합니다;joesonghamnida;Mi scusi;늦어서 죄송합니다.;Mi scusi per il ritardo.\n네;ne;Sì;네, 맞아요.;Sì, è giusto.\n아니요;aniyo;No;아니요, 괜찮아요.;No, va bene così.\n물;mul;Acqua;물 좀 주세요.;Mi dia un po' d'acqua, per favore.\n밥;bap;Riso / pasto;밥 먹었어요?;Hai mangiato?\n사람;saram;Persona;저 사람은 누구예요?;Chi è quella persona?\n친구;chingu;Amico;친구를 만나요.;Incontro un amico.\n학교;hakgyo;Scuola;학교에 가요.;Vado a scuola.\n집;jip;Casa;집에 가고 싶어요.;Voglio andare a casa.\n가다;gada;Andare;지금 어디 가요?;Dove vai adesso?\n오다;oda;Venire;친구가 와요.;Arriva un amico.\n먹다;meokda;Mangiare;김치를 먹어요.;Mangio il kimchi.\n마시다;masida;Bere;커피를 마셔요.;Bevo un caffè.\n보다;boda;Guardare / vedere;영화를 봐요.;Guardo un film.\n하다;hada;Fare;한국어 공부를 해요.;Studio coreano.\n좋다;jota;Essere buono / bello;날씨가 좋아요.;Il tempo è bello.\n크다;keuda;Essere grande;이 집은 커요.;Questa casa è grande.\n작다;jakda;Essere piccolo;가방이 작아요.;La borsa è piccola.\n맛있다;masitda;Essere buono (cibo);이 음식은 맛있어요.;Questo cibo è buono.\n오늘;oneul;Oggi;오늘은 월요일이에요.;Oggi è lunedì.\n내일;naeil;Domani;내일 만나요.;Ci vediamo domani.\n어제;eoje;Ieri;어제 바빴어요.;Ieri ero impegnato.\n시간;sigan;Tempo / ora;시간이 없어요.;Non ho tempo.\n책;chaek;Libro;책을 읽어요.;Leggo un libro.\n한국어;hangugeo;Lingua coreana;한국어를 공부해요.;Studio il coreano.\n이탈리아;itallia;Italia;저는 이탈리아 사람이에요.;Sono italiano.\n커피;keopi;Caffè;커피 한 잔 주세요.;Un caffè, per favore.\n가족;gajok;Famiglia;가족이 보고 싶어요.;Mi manca la famiglia.\n이름;ireum;Nome;이름이 뭐예요?;Come ti chiami?\n어디;eodi;Dove;화장실이 어디예요?;Dov'è il bagno?\n얼마;eolma;Quanto (prezzo);이거 얼마예요?;Quanto costa questo?\n알다;alda;Sapere / conoscere;그 사람을 알아요.;Conosco quella persona.\n모르다;moreuda;Non sapere;잘 모르겠어요.;Non lo so bene.\n비;bi;Pioggia;비가 와요.;Piove.\n바다;bada;Mare;바다에 가고 싶어요.;Voglio andare al mare.\n음식;eumsik;Cibo;한국 음식을 좋아해요.;Mi piace il cibo coreano.\n일;il;Lavoro;오늘 일이 많아요.;Oggi ho molto lavoro.\n노래;norae;Canzone;노래를 불러요.;Canto una canzone."
+    },
+    "remoto": {
+     "index": 16,
+     "type": "TEXT",
+     "title": "(interno) lista scaricata",
+     "value": "-"
+    },
+    "lista": {
+     "index": 17,
+     "type": "TEXT",
+     "title": "(interno) lista attiva",
+     "value": "",
+     "toggles": 10,
+     "global_formula": "$if(tc(count, gv(remoto), \";\") >= 4, gv(remoto), gv(locale))$"
+    },
+    "mode": {
+     "index": 2,
+     "type": "LIST",
+     "title": "Modalità",
+     "entries": "giorno##Parola del giorno,sblocco##Cambia allo sblocco,tocco##Cambia solo al tocco",
+     "value": "giorno"
+    },
+    "alone": {
+     "index": 3,
+     "type": "COLOR",
+     "title": "Colore alone",
+     "value": "#E0000000"
+    },
+    "alonesf": {
+     "index": 18,
+     "type": "NUMBER",
+     "title": "Intensità alone (sfocatura)",
+     "min": 0,
+     "max": 200,
+     "value": 70
+    },
+    "pill": {
+     "index": 4,
+     "type": "COLOR",
+     "title": "Pillola",
+     "value": "#33FFFFFF"
+    },
+    "pillon": {
+     "index": 5,
+     "type": "COLOR",
+     "title": "Pillola attiva",
+     "value": "#80FFFFFF"
+    },
+    "fbold": {
+     "index": 6,
+     "type": "FONT",
+     "title": "Font titolo",
+     "value": "kfile://org.kustom.provider/fonts/Pretendard-Bold.otf"
+    },
+    "fmed": {
+     "index": 7,
+     "type": "FONT",
+     "title": "Font testo",
+     "value": "kfile://org.kustom.provider/fonts/Pretendard-Medium.otf"
+    },
+    "freg": {
+     "index": 8,
+     "type": "FONT",
+     "title": "Font etichette",
+     "value": "kfile://org.kustom.provider/fonts/Pretendard-Regular.otf"
+    },
+    "cnt": {
+     "index": 9,
+     "type": "TEXT",
+     "title": "(interno) contatore",
+     "value": "0"
+    },
+    "rom": {
+     "index": 10,
+     "type": "TEXT",
+     "title": "(interno) lettura",
+     "value": "off"
+    },
+    "ita": {
+     "index": 11,
+     "type": "TEXT",
+     "title": "(interno) significato",
+     "value": "off"
+    },
+    "uso": {
+     "index": 12,
+     "type": "TEXT",
+     "title": "(interno) esempio",
+     "value": "off"
+    },
+    "n": {
+     "index": 13,
+     "type": "TEXT",
+     "title": "(interno) totale",
+     "value": "1",
+     "toggles": 10,
+     "global_formula": "$mu(floor, tc(count, gv(lista), \";\") / 4)$"
+    },
+    "i": {
+     "index": 14,
+     "type": "TEXT",
+     "title": "(interno) indice",
+     "value": "0",
+     "toggles": 10,
+     "global_formula": "$(if(gv(mode)=giorno, df(D), 0) + gv(cnt)) % gv(n)$"
+    }
+   },
+   "internal_flows": [
+    {
+     "id": "Favanti",
+     "name": "Avanti (tocco)",
+     "t": [
+      {
+       "id": "T1",
+       "type": "T_MANUAL"
+      }
+     ],
+     "a": [
+      {
+       "id": "Aa1",
+       "type": "A_FORMULA",
+       "params": {
+        "formula": "$gv(cnt)+1$"
+       }
+      },
+      {
+       "id": "Aa2",
+       "type": "A_GLOBAL",
+       "params": {
+        "global": "cnt"
+       }
+      },
+      {
+       "id": "Ar0",
+       "type": "A_FORMULA",
+       "params": {
+        "formula": "off"
+       }
+      },
+      {
+       "id": "Ar1",
+       "type": "A_GLOBAL",
+       "params": {
+        "global": "rom"
+       }
+      },
+      {
+       "id": "Ar2",
+       "type": "A_GLOBAL",
+       "params": {
+        "global": "ita"
+       }
+      },
+      {
+       "id": "Ar3",
+       "type": "A_GLOBAL",
+       "params": {
+        "global": "uso"
+       }
+      }
+     ]
+    },
+    {
+     "id": "Fsblocco",
+     "name": "Avanti (sblocco)",
+     "t": [
+      {
+       "id": "T1",
+       "type": "T_FORMULA",
+       "params": {
+        "formula": "$si(visible)*10 + si(locked)$",
+        "trigger": "ON_CHANGE"
+       }
+      }
+     ],
+     "a": [
+      {
+       "id": "Bs",
+       "type": "A_STOP_IF",
+       "params": {
+        "mode": "EMPTY",
+        "formula": "$if(gv(mode)=sblocco & si(visible)=1 & si(locked)=0, 1, 0)$"
+       }
+      },
+      {
+       "id": "Ba1",
+       "type": "A_FORMULA",
+       "params": {
+        "formula": "$gv(cnt)+1$"
+       }
+      },
+      {
+       "id": "Ba2",
+       "type": "A_GLOBAL",
+       "params": {
+        "global": "cnt"
+       }
+      },
+      {
+       "id": "Br0",
+       "type": "A_FORMULA",
+       "params": {
+        "formula": "off"
+       }
+      },
+      {
+       "id": "Br1",
+       "type": "A_GLOBAL",
+       "params": {
+        "global": "rom"
+       }
+      },
+      {
+       "id": "Br2",
+       "type": "A_GLOBAL",
+       "params": {
+        "global": "ita"
+       }
+      },
+      {
+       "id": "Br3",
+       "type": "A_GLOBAL",
+       "params": {
+        "global": "uso"
+       }
+      }
+     ]
+    },
+    {
+     "id": "Fscarica",
+     "name": "Scarica lista da GitHub",
+     "t": [
+      {
+       "id": "T1",
+       "type": "T_ONCE"
+      },
+      {
+       "id": "T2",
+       "type": "T_MANUAL"
+      },
+      {
+       "id": "T3",
+       "type": "T_CRON",
+       "params": {
+        "cron_string": "17 6 * * *"
+       }
+      }
+     ],
+     "a": [
+      {
+       "id": "E1",
+       "type": "A_WGET",
+       "params": {
+        "uri": "$gv(url)$",
+        "method": "GET"
+       }
+      },
+      {
+       "id": "E2",
+       "type": "A_GLOBAL",
+       "params": {
+        "global": "remoto",
+        "store_mode": "TEXT"
+       }
+      }
+     ]
+    },
+    {
+     "id": "Fgiorno",
+     "name": "Nuovo giorno: nascondi",
+     "t": [
+      {
+       "id": "T1",
+       "type": "T_FORMULA",
+       "params": {
+        "formula": "$df(D)$",
+        "trigger": "ON_CHANGE"
+       }
+      }
+     ],
+     "a": [
+      {
+       "id": "Cr0",
+       "type": "A_FORMULA",
+       "params": {
+        "formula": "off"
+       }
+      },
+      {
+       "id": "Cr1",
+       "type": "A_GLOBAL",
+       "params": {
+        "global": "rom"
+       }
+      },
+      {
+       "id": "Cr2",
+       "type": "A_GLOBAL",
+       "params": {
+        "global": "ita"
+       }
+      },
+      {
+       "id": "Cr3",
+       "type": "A_GLOBAL",
+       "params": {
+        "global": "uso"
+       }
+      }
+     ]
+    }
+   ],
+   "viewgroup_items": [
+    {
+     "internal_type": "StackLayerModule",
+     "internal_title": "Colonna",
+     "config_stacking": "VERTICAL_LEFT",
+     "config_margin": 0,
+     "viewgroup_items": [
+      {
+       "internal_type": "TextModule",
+       "text_expression": "$tc(split, tc(split, gv(lista), tc(utf, a), gv(i)), \";\", 0)$",
+       "text_size": 40,
+       "text_family": "kfile://org.kustom.provider/fonts/Pretendard-Bold.otf",
+       "paint_color": "#FFFFFFFF",
+       "text_align": "LEFT",
+       "internal_title": "Parola (tocca = avanti)",
+       "internal_events": [
+        {
+         "type": "SINGLE_TAP",
+         "action": "TRIGGER_FLOW",
+         "flow_id": "Favanti"
+        }
+       ],
+       "internal_toggles": {
+        "text_family": 100,
+        "fx_shadow_color": 100,
+        "fx_shadow_blur": 100
+       },
+       "internal_globals": {
+        "text_family": "fbold",
+        "fx_shadow_color": "alone",
+        "fx_shadow_blur": "alonesf"
+       },
+       "fx_shadow": "OUTER",
+       "fx_shadow_color": "#E0000000",
+       "fx_shadow_blur": 70,
+       "fx_shadow_distance": 0
+      },
+      {
+       "internal_type": "TextModule",
+       "text_expression": "$if(gv(mode)=giorno, \"Parola del giorno\", gv(mode)=sblocco, \"Cambia allo sblocco\", \"Cambia al tocco\")$  ·  $gv(i)+1$/$gv(n)$",
+       "text_size": 14,
+       "text_family": "kfile://org.kustom.provider/fonts/Pretendard-Medium.otf",
+       "paint_color": "#A6FFFFFF",
+       "text_align": "LEFT",
+       "internal_title": "Modalità (tocca = cambia)",
+       "position_padding_top": 2,
+       "position_padding_bottom": 14,
+       "internal_events": [
+        {
+         "type": "SINGLE_TAP",
+         "action": "SWITCH_GLOBAL",
+         "switch": "mode",
+         "switch_list": "NEXT"
+        }
+       ],
+       "internal_toggles": {
+        "text_family": 100,
+        "fx_shadow_color": 100,
+        "fx_shadow_blur": 100
+       },
+       "internal_globals": {
+        "text_family": "fmed",
+        "fx_shadow_color": "alone",
+        "fx_shadow_blur": "alonesf"
+       },
+       "fx_shadow": "OUTER",
+       "fx_shadow_color": "#E0000000",
+       "fx_shadow_blur": 70,
+       "fx_shadow_distance": 0
+      },
+      {
+       "internal_type": "StackLayerModule",
+       "internal_title": "Pulsanti",
+       "config_stacking": "HORIZONTAL_CENTER",
+       "config_margin": 8,
+       "position_padding_bottom": 16,
+       "viewgroup_items": [
+        {
+         "internal_type": "OverlapLayerModule",
+         "internal_title": "Pillola 가 → ga",
+         "internal_events": [
+          {
+           "type": "SINGLE_TAP",
+           "action": "SWITCH_GLOBAL",
+           "switch": "rom",
+           "switch_text": "$if(gv(rom)=on, off, on)$"
+          }
+         ],
+         "viewgroup_items": [
+          {
+           "internal_type": "ShapeModule",
+           "internal_title": "Fondo",
+           "shape_type": "RECT",
+           "shape_width": 74,
+           "shape_height": 26,
+           "shape_corners": 13,
+           "paint_color": "#33FFFFFF",
+           "internal_toggles": {
+            "paint_color": 10
+           },
+           "internal_formulas": {
+            "paint_color": "$if(gv(rom)=on, gv(pillon), gv(pill))$"
+           }
+          },
+          {
+           "internal_type": "TextModule",
+           "internal_title": "Etichetta",
+           "text_expression": "가 → ga",
+           "text_size": 11.5,
+           "text_family": "kfile://org.kustom.provider/fonts/Pretendard-Medium.otf",
+           "paint_color": "#FFFFFFFF",
+           "text_align": "CENTER",
+           "position_anchor": "CENTER",
+           "internal_toggles": {
+            "text_family": 100
+           },
+           "internal_globals": {
+            "text_family": "fmed"
+           }
+          }
+         ]
+        },
+        {
+         "internal_type": "OverlapLayerModule",
+         "internal_title": "Pillola Significato",
+         "internal_events": [
+          {
+           "type": "SINGLE_TAP",
+           "action": "SWITCH_GLOBAL",
+           "switch": "ita",
+           "switch_text": "$if(gv(ita)=on, off, on)$"
+          }
+         ],
+         "viewgroup_items": [
+          {
+           "internal_type": "ShapeModule",
+           "internal_title": "Fondo",
+           "shape_type": "RECT",
+           "shape_width": 74,
+           "shape_height": 26,
+           "shape_corners": 13,
+           "paint_color": "#33FFFFFF",
+           "internal_toggles": {
+            "paint_color": 10
+           },
+           "internal_formulas": {
+            "paint_color": "$if(gv(ita)=on, gv(pillon), gv(pill))$"
+           }
+          },
+          {
+           "internal_type": "TextModule",
+           "internal_title": "Etichetta",
+           "text_expression": "Significato",
+           "text_size": 11.5,
+           "text_family": "kfile://org.kustom.provider/fonts/Pretendard-Medium.otf",
+           "paint_color": "#FFFFFFFF",
+           "text_align": "CENTER",
+           "position_anchor": "CENTER",
+           "internal_toggles": {
+            "text_family": 100
+           },
+           "internal_globals": {
+            "text_family": "fmed"
+           }
+          }
+         ]
+        },
+        {
+         "internal_type": "OverlapLayerModule",
+         "internal_title": "Pillola Esempio",
+         "internal_events": [
+          {
+           "type": "SINGLE_TAP",
+           "action": "SWITCH_GLOBAL",
+           "switch": "uso",
+           "switch_text": "$if(gv(uso)=on, off, on)$"
+          }
+         ],
+         "viewgroup_items": [
+          {
+           "internal_type": "ShapeModule",
+           "internal_title": "Fondo",
+           "shape_type": "RECT",
+           "shape_width": 74,
+           "shape_height": 26,
+           "shape_corners": 13,
+           "paint_color": "#33FFFFFF",
+           "internal_toggles": {
+            "paint_color": 10
+           },
+           "internal_formulas": {
+            "paint_color": "$if(gv(uso)=on, gv(pillon), gv(pill))$"
+           }
+          },
+          {
+           "internal_type": "TextModule",
+           "internal_title": "Etichetta",
+           "text_expression": "Esempio",
+           "text_size": 11.5,
+           "text_family": "kfile://org.kustom.provider/fonts/Pretendard-Medium.otf",
+           "paint_color": "#FFFFFFFF",
+           "text_align": "CENTER",
+           "position_anchor": "CENTER",
+           "internal_toggles": {
+            "text_family": 100
+           },
+           "internal_globals": {
+            "text_family": "fmed"
+           }
+          }
+         ]
+        },
+        {
+         "internal_type": "FontIconModule",
+         "internal_title": "Aggiorna lista",
+         "icon_set": "iconify://custom?name=Aggiorna",
+         "icon_icon": "refresh#H4sIALjsFmsC/1XOTQqDMBAF4KsM07X5M4oU46KL7noIqalJmyaiqfH41YIFh7f6ePCmnuYelrfzk0IT43CmNKVEUk7C2FPBGKNrA2G2Ol3CopABAyHXIDyscwp98BphimN4aYWn6+92yJLtolHISfEnZ72+t4PCMXx8d+BnsH73ph7aaKBTeBMMuGgrqNZtDjwTJJdZQcoS6bElZ2kyuen2dfMFBt6RtN0AAAA=",
+         "icon_color_mode": "COLORIZE",
+         "icon_size": 20,
+         "paint_color": "#D9FFFFFF",
+         "position_padding_left": 6,
+         "position_padding_right": 6,
+         "internal_events": [
+          {
+           "type": "SINGLE_TAP",
+           "action": "TRIGGER_FLOW",
+           "flow_id": "Fscarica"
+          }
+         ],
+         "fx_shadow": "OUTER",
+         "fx_shadow_color": "#E0000000",
+         "fx_shadow_blur": 70,
+         "fx_shadow_distance": 0,
+         "internal_toggles": {
+          "fx_shadow_color": 100,
+          "fx_shadow_blur": 100
+         },
+         "internal_globals": {
+          "fx_shadow_color": "alone",
+          "fx_shadow_blur": "alonesf"
+         }
+        }
+       ]
+      },
+      {
+       "internal_type": "TextModule",
+       "text_expression": "$if(gv(rom)=on, tc(split, tc(split, gv(lista), tc(utf, a), gv(i)), \";\", 1), \"·  ·  ·\")$  [c=#59FFFFFF]|[/c]  [f=freg][c=#D9FFFFFF]Lettura[/c][/f]",
+       "text_size": 14,
+       "text_family": "kfile://org.kustom.provider/fonts/Pretendard-Medium.otf",
+       "paint_color": "#FFFFFFFF",
+       "text_align": "LEFT",
+       "internal_title": "Riga lettura",
+       "text_size_type": "FIXED_WIDTH",
+       "text_width": 330,
+       "text_lines": 3,
+       "internal_events": [
+        {
+         "type": "SINGLE_TAP",
+         "action": "SWITCH_GLOBAL",
+         "switch": "rom",
+         "switch_text": "$if(gv(rom)=on, off, on)$"
+        }
+       ],
+       "position_padding_bottom": 8,
+       "internal_toggles": {
+        "text_family": 100,
+        "fx_shadow_color": 100,
+        "fx_shadow_blur": 100
+       },
+       "internal_globals": {
+        "text_family": "fmed",
+        "fx_shadow_color": "alone",
+        "fx_shadow_blur": "alonesf"
+       },
+       "fx_shadow": "OUTER",
+       "fx_shadow_color": "#E0000000",
+       "fx_shadow_blur": 70,
+       "fx_shadow_distance": 0
+      },
+      {
+       "internal_type": "TextModule",
+       "text_expression": "$if(gv(ita)=on, tc(split, tc(split, gv(lista), tc(utf, a), gv(i)), \";\", 2), \"·  ·  ·\")$  [c=#59FFFFFF]|[/c]  [f=freg][c=#D9FFFFFF]Significato[/c][/f]",
+       "text_size": 14,
+       "text_family": "kfile://org.kustom.provider/fonts/Pretendard-Medium.otf",
+       "paint_color": "#FFFFFFFF",
+       "text_align": "LEFT",
+       "internal_title": "Riga significato",
+       "text_size_type": "FIXED_WIDTH",
+       "text_width": 330,
+       "text_lines": 3,
+       "internal_events": [
+        {
+         "type": "SINGLE_TAP",
+         "action": "SWITCH_GLOBAL",
+         "switch": "ita",
+         "switch_text": "$if(gv(ita)=on, off, on)$"
+        }
+       ],
+       "position_padding_bottom": 8,
+       "internal_toggles": {
+        "text_family": 100,
+        "fx_shadow_color": 100,
+        "fx_shadow_blur": 100
+       },
+       "internal_globals": {
+        "text_family": "fmed",
+        "fx_shadow_color": "alone",
+        "fx_shadow_blur": "alonesf"
+       },
+       "fx_shadow": "OUTER",
+       "fx_shadow_color": "#E0000000",
+       "fx_shadow_blur": 70,
+       "fx_shadow_distance": 0
+      },
+      {
+       "internal_type": "StackLayerModule",
+       "internal_title": "Riga esempio",
+       "config_stacking": "HORIZONTAL_TOP",
+       "config_margin": 4,
+       "viewgroup_items": [
+        {
+         "internal_type": "TextModule",
+         "text_expression": "$if(gv(uso)=on, tc(split, tc(split, gv(lista), tc(utf, a), gv(i)), \";\", 3), \"·  ·  ·\")$  [c=#59FFFFFF]|[/c]  [f=freg][c=#D9FFFFFF]Esempio[/c][/f]$if(gv(uso)=on, tc(utf, a) + \"[s=0.85][f=freg][c=#99FFFFFF]\" + tc(split, tc(split, gv(lista), tc(utf, a), gv(i)), \";\", 4) + \"[/c][/f][/s]\", \"\")$",
+         "text_size": 14,
+         "text_family": "kfile://org.kustom.provider/fonts/Pretendard-Medium.otf",
+         "paint_color": "#FFFFFFFF",
+         "text_align": "LEFT",
+         "internal_title": "Testo esempio",
+         "text_size_type": "FIXED_WIDTH",
+         "text_width": 300,
+         "text_lines": 4,
+         "internal_events": [
+          {
+           "type": "SINGLE_TAP",
+           "action": "SWITCH_GLOBAL",
+           "switch": "uso",
+           "switch_text": "$if(gv(uso)=on, off, on)$"
+          }
+         ],
+         "internal_toggles": {
+          "text_family": 100,
+          "fx_shadow_color": 100,
+          "fx_shadow_blur": 100
+         },
+         "internal_globals": {
+          "text_family": "fmed",
+          "fx_shadow_color": "alone",
+          "fx_shadow_blur": "alonesf"
+         },
+         "fx_shadow": "OUTER",
+         "fx_shadow_color": "#E0000000",
+         "fx_shadow_blur": 70,
+         "fx_shadow_distance": 0
+        },
+        {
+         "internal_type": "OverlapLayerModule",
+         "internal_title": "Ascolta (visibile con esempio)",
+         "internal_toggles": {
+          "config_visible": 10
+         },
+         "internal_formulas": {
+          "config_visible": "$if(gv(uso)=on, ALWAYS, REMOVE)$"
+         },
+         "viewgroup_items": [
+          {
+           "internal_type": "FontIconModule",
+           "internal_title": "Ascolta su Traduttore",
+           "icon_set": "iconify://custom?name=Ascolta",
+           "icon_icon": "speaker#H4sIAAAAAAAC/1WPyw6CMBBFf2UyrukDWhRjXbgwLvQjiKBUa0ugUuLXW0wwOpm7OXMWczf9cIXxYWyvsPG+XVMaQiAhI6670pQxRqOBMOg67NyokAGDVMRFuGhjFFpna4Ted+5eK1zsPzODJOjKNwo5kV9ktK3PZauwc09b/eGb03bm201b+gYqhScBBZFNRuSRpyCJHHhmEkFkIg7ihfTH5PEKRSlAwPQoj8n/hRXkRJbLqE2ZJc4na6q6fQMT02tlEgEAAA==",
+           "icon_color_mode": "COLORIZE",
+           "icon_size": 20,
+           "paint_color": "#D9FFFFFF",
+           "internal_events": [
+            {
+             "type": "SINGLE_TAP",
+             "action": "OPEN_LINK",
+             "url": "https://translate.google.com/?sl=ko&tl=it&op=translate&text=$tc(url, tc(split, tc(split, gv(lista), tc(utf, a), gv(i)), \";\", 3))$"
+            }
+           ],
+           "fx_shadow": "OUTER",
+           "fx_shadow_color": "#E0000000",
+           "fx_shadow_blur": 70,
+           "fx_shadow_distance": 0,
+           "internal_toggles": {
+            "fx_shadow_color": 100,
+            "fx_shadow_blur": 100
+           },
+           "internal_globals": {
+            "fx_shadow_color": "alone",
+            "fx_shadow_blur": "alonesf"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
+##KUSTOMCLIP##
